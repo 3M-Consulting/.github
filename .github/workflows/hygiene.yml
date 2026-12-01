@@ -116,7 +116,7 @@ jobs:
         uses: zizmorcore/zizmor-action@85b2b9fb8e3325e7a23d7d0a9d7ba5ae0f999e3e # v0.7.1
         with:
           # renovate: datasource=github-releases depName=zizmorcore/zizmor
-          version: 1.31.1
+          version: 1.33.1
           # Findings in the log and the exit code; no SARIF, which would not fail the job.
           advanced-security: false
           online-audits: true
